@@ -1,0 +1,21 @@
+{
+  "name": "git-commit-helper",
+  "version": "1.0.0",
+  "description": "Generate conventional commit messages by analyzing git changes and project context",
+  "author": "donnieyu",
+  "repository": "https://github.com/donnieyu/claude-agents-library",
+  "claudeCodeVersion": ">=1.0.0",
+  "permissions": [
+    "Bash(git diff:*)",
+    "Bash(git status:*)",
+    "Bash(git log:*)",
+    "Bash(git branch:*)",
+    "Bash(git show:*)"
+  ],
+  "category": "git",
+  "tags": ["git", "commits", "conventional-commits", "automation"],
+  "keywords": ["git", "commit", "conventional", "automation", "development"],
+  "license": "MIT",
+  "homepage": "https://github.com/donnieyu/claude-agents-library/tree/main/agents/git-commit-helper",
+  "bugs": "https://github.com/donnieyu/claude-agents-library/issues"
+}
