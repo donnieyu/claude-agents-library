@@ -1,0 +1,23 @@
+{
+  "projectType": "generic",
+  "useGlobalConventions": true,
+  "conventionsFile": null,
+  "progressFile": "PROGRESS.md",
+  "customScopes": {
+    "docs": "*.md, docs/*, documentation/*",
+    "config": "*.config.*, .env*, .*rc, *.yml, *.yaml, *.toml",
+    "deps": "package.json, requirements.txt, Cargo.toml, go.mod, pom.xml",
+    "test": "tests/*, *_test.*, *.test.*, __tests__/*",
+    "ci": ".github/*, .gitlab-ci.yml, .circleci/*, azure-pipelines.yml"
+  },
+  "commitMessageFormat": {
+    "maxLength": 50,
+    "requireScope": false,
+    "requireBody": false
+  },
+  "progressIntegration": {
+    "enabled": true,
+    "taskFormat": "checkbox",
+    "stageIndicator": "Current Phase:"
+  }
+}

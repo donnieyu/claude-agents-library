@@ -1,0 +1,28 @@
+{
+  "projectType": "nextjs",
+  "useGlobalConventions": true,
+  "conventionsFile": null,
+  "progressFile": "PROGRESS.md",
+  "customScopes": {
+    "api": "src/app/api/*, pages/api/*, app/api/*",
+    "ui": "src/components/*, components/*, src/components/ui/*",
+    "pages": "src/app/*, pages/*, app/*",
+    "lib": "src/lib/*, lib/*",
+    "types": "src/types/*, types/*",
+    "hooks": "src/hooks/*, hooks/*",
+    "utils": "src/utils/*, utils/*",
+    "styles": "src/styles/*, styles/*, *.css, *.scss",
+    "config": "*.config.*, .env*, next.config.*, tailwind.config.*",
+    "deps": "package.json, package-lock.json, yarn.lock, pnpm-lock.yaml"
+  },
+  "commitMessageFormat": {
+    "maxLength": 50,
+    "requireScope": false,
+    "requireBody": false
+  },
+  "progressIntegration": {
+    "enabled": true,
+    "taskFormat": "checkbox",
+    "stageIndicator": "Current Phase:"
+  }
+}

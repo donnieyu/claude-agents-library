@@ -1,0 +1,18 @@
+{
+  "projectName": "",
+  "projectType": "generic",
+  "useGlobalConventions": true,
+  "conventionsFile": null,
+  "progressFile": "PROGRESS.md",
+  "customScopes": {},
+  "commitMessageFormat": {
+    "maxLength": 50,
+    "requireScope": false,
+    "requireBody": false
+  },
+  "progressIntegration": {
+    "enabled": true,
+    "taskFormat": "checkbox",
+    "stageIndicator": "Current Phase:"
+  }
+}
